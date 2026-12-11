@@ -20,3 +20,7 @@ The app evaluates the live controller and loads its built-in helpers without the
 Technical diagnostics are encrypted. Session diagnostics exports a private support report; nothing uploads automatically. Source code, build files and private support keys are not part of the distribution.
 
 See [Quick start](QUICKSTART.md), [Help](HELP.md), [Compatibility](COMPATIBILITY.md), [Licence](LICENSE.txt) and [Third-party notices](THIRD-PARTY-NOTICES.txt).
+
+## Microsoft Edge download notice
+
+Microsoft Defender SmartScreen may warn that a new or infrequently downloaded app is unfamiliar. This executable has an embedded integrity seal but no Windows Authenticode publisher certificate, so Windows may show an unknown-publisher warning. A reputation warning is different from a named malware detection. If Edge or antivirus reports malware, send support the exact message and release version for investigation; do not assume it is a false positive. See [Microsoft's SmartScreen guidance](https://learn.microsoft.com/en-us/windows/apps/package-and-deploy/smartscreen-reputation).
